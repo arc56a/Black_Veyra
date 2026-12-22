@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="BLACK VEYRA — استديو ألعاب مستقل.">
+  <title>BLACK VEYRA — Independent Game Studio</title>
+
+  <link rel="icon" href="assets/black-veyra-profile.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <!-- خلفية متدرجة + جزيئات حمراء -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow bg-glow--top"></div>
+    <div class="bg-glow bg-glow--bottom"></div>
+    <div class="embers"></div>
+  </div>
+
+  <!-- شاشة الدخول: الضغط يشغّل الموسيقى ويفتح الموقع -->
+  <div class="gate" id="gate" role="button" tabindex="0" aria-label="اضغط للدخول">
+    <div class="gate-glow" aria-hidden="true"></div>
+
+    <div class="gate-seal">
+      <span class="gate-ring gate-ring--1" aria-hidden="true"></span>
+      <span class="gate-ring gate-ring--2" aria-hidden="true"></span>
+      <span class="gate-ring gate-ring--3" aria-hidden="true"></span>
+      <img src="assets/black-veyra-profile.jpeg" alt="BLACK VEYRA">
+    </div>
+
+    <h1 class="gate-title">BLACK VEYRA</h1>
+    <p class="gate-hint"><span class="gate-finger" aria-hidden="true"></span>اضغط على الشعار للدخول</p>
+    <p class="gate-sub">🎧 التجربة أجمل مع الصوت</p>
+
+    <span class="gate-slash" aria-hidden="true"></span>
+  </div>
+
+  <!-- موسيقى الموقع -->
+  <audio id="bgm" src="assets/music.mp3" loop preload="auto"></audio>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="إيقاف/تشغيل الموسيقى">
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <main class="page" id="top">
+
+    <!-- البروفايل: بانر + صورة شخصية -->
+    <section class="profile-card reveal" aria-label="BLACK VEYRA">
+      <div class="banner">
+        <img src="assets/banner.jpeg" alt="بانر BLACK VEYRA">
+      </div>
+
+      <div class="avatar">
+        <span class="avatar-ring" aria-hidden="true"></span>
+        <img src="assets/black-veyra-profile.jpeg" alt="شعار BLACK VEYRA">
+      </div>
+
+      <div class="identity">
+        <h1 class="title">BLACK VEYRA</h1>
+        <p class="tagline">Independent Game Developer</p>
+        <p class="bio">استديو ألعاب مستقل يصنع عوالم مظلمة وقصصًا لا تُنسى.</p>
+
+        <ul class="chips">
+          <li>EST. 2026</li>
+          <li>INDIE</li>
+        </ul>
+
+        <div class="actions">
+          <a class="btn btn--primary" href="#games">استكشف ألعابنا</a>
+          <a class="btn btn--ghost" href="#contact">تواصل معنا</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- فاصل بنمط الشعار -->
+    <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <!-- الألعاب -->
+    <section class="games" id="games">
+      <header class="section-head reveal">
+        <span class="section-kicker">OUR GAMES</span>
+        <h2>ألعاب الاستديو</h2>
+        <p>أعمالنا المنشورة وتحت التطوير</p>
+      </header>
+
+      <div class="games-grid" id="gamesGrid"><!-- تُملأ من script.js --></div>
+    </section>
+
+    <!-- التواصل -->
+    <section class="contact reveal" id="contact">
+      <h2>تابعنا</h2>
+      <div class="socials">
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Discord">DC</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">BLACK VEYRA</span>
+    <span>© <span id="year">2026</span> · جميع الحقوق محفوظة</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
