@@ -16,6 +16,12 @@ const I18N = {
     studioBio: 'استديو ألعاب مستقل يصنع عوالم مظلمة وقصصًا لا تُنسى.',
     exploreGames: 'استكشف ألعابنا',
     contactUs: 'تواصل معنا',
+    gameStore: 'متجر اللعبة',
+    storeAccount: 'الحساب', storeSignedIn: 'حسابي', storeCart: 'السلة',
+    gameOverview: 'عن اللعبة',
+    gameStoreSub: 'الموارد والعروض والإكسسوارات',
+    previousImage: 'الصورة السابقة', nextImage: 'الصورة التالية',
+    loadingImage: 'جاري تحميل دقة 4K…', imageError: 'تعذّر تحميل الدقة الكاملة',
     gamesTitle: 'ألعاب الاستديو',
     gamesSub: 'أعمالنا المنشورة وتحت التطوير',
     followTitle: 'تابعنا',
@@ -24,7 +30,8 @@ const I18N = {
     closeAria: 'إغلاق',
     enterGame: 'دخول إلى ملف اللعبة ←',
     backToStudio: 'العودة للاستديو',
-    downloadTitle: 'منصات التحميل',
+    downloadTitle: 'المنصات والمتجر',
+    gameStoreShort: 'المتجر', gameStoreAction: 'تصفح المتجر',
     screenshotsTitle: 'صور عن اللعبة',
     screenshotsCount: (n) => (n ? `${n} صور` : 'قريبًا'),
     screenshotSoon: (i) => `لقطة #${i} · قريبًا`,
@@ -55,6 +62,12 @@ const I18N = {
     studioBio: 'An independent game studio crafting dark worlds and unforgettable stories.',
     exploreGames: 'Explore Our Games',
     contactUs: 'Contact Us',
+    gameStore: 'Game Store',
+    storeAccount: 'Account', storeSignedIn: 'My account', storeCart: 'Cart',
+    gameOverview: 'Game overview',
+    gameStoreSub: 'Resources, offers & accessories',
+    previousImage: 'Previous image', nextImage: 'Next image',
+    loadingImage: 'Loading 4K…', imageError: 'Full resolution could not load',
     gamesTitle: 'Studio Games',
     gamesSub: 'Our released and upcoming titles',
     followTitle: 'Follow Us',
@@ -63,8 +76,9 @@ const I18N = {
     closeAria: 'Close',
     enterGame: 'View Game Profile →',
     backToStudio: 'Back to Studio',
-    downloadTitle: 'Available On',
-    screenshotsTitle: 'Screenshots',
+    downloadTitle: 'Platforms & Store',
+    gameStoreShort: 'Game Store', gameStoreAction: 'Browse store',
+    screenshotsTitle: 'Game Gallery',
     screenshotsCount: (n) => (n ? `${n} images` : 'Coming soon'),
     screenshotSoon: (i) => `Shot #${i} · Coming soon`,
     aboutTitle: 'About This Game',
@@ -138,7 +152,89 @@ const GAMES = [
       },
     ],
     // صور من داخل اللعبة (تُعرض بطريقة سوق بلاي) — أضف مسارات الصور هنا لاحقًا
-    screenshots: [],
+    storeUrl: 'store.html',
+    screenshots: [
+          {
+                "src": "assets/al-futuhat-gallery/01-round-city.webp",
+                "thumb": "assets/al-futuhat-gallery/01-round-city-thumb.webp",
+                "alt": {
+                      "ar": "المدينة المدورة",
+                      "en": "Round City"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/02-army-formation.webp",
+                "thumb": "assets/al-futuhat-gallery/02-army-formation-thumb.webp",
+                "alt": {
+                      "ar": "تشكيلات الجيش",
+                      "en": "Army Formation"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/03-market-caravan.webp",
+                "thumb": "assets/al-futuhat-gallery/03-market-caravan-thumb.webp",
+                "alt": {
+                      "ar": "السوق والقافلة",
+                      "en": "Market Caravan"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/04-riverside-town.webp",
+                "thumb": "assets/al-futuhat-gallery/04-riverside-town-thumb.webp",
+                "alt": {
+                      "ar": "مدينة على ضفة النهر",
+                      "en": "Riverside Town"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/05-shield-wall.webp",
+                "thumb": "assets/al-futuhat-gallery/05-shield-wall-thumb.webp",
+                "alt": {
+                      "ar": "صفوف الدروع",
+                      "en": "Shield Wall"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/06-dawn-across-the-river.webp",
+                "thumb": "assets/al-futuhat-gallery/06-dawn-across-the-river-thumb.webp",
+                "alt": {
+                      "ar": "الفجر عبر النهر",
+                      "en": "Dawn Across the River"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/07-moonlit-cavalry.webp",
+                "thumb": "assets/al-futuhat-gallery/07-moonlit-cavalry-thumb.webp",
+                "alt": {
+                      "ar": "الفرسان تحت ضوء القمر",
+                      "en": "Moonlit Cavalry"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/08-grand-mosque.webp",
+                "thumb": "assets/al-futuhat-gallery/08-grand-mosque-thumb.webp",
+                "alt": {
+                      "ar": "المسجد الكبير",
+                      "en": "Grand Mosque"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/09-palace-at-dusk.webp",
+                "thumb": "assets/al-futuhat-gallery/09-palace-at-dusk-thumb.webp",
+                "alt": {
+                      "ar": "القصر وقت الغروب",
+                      "en": "Palace at Dusk"
+                }
+          },
+          {
+                "src": "assets/al-futuhat-gallery/10-night-watch.webp",
+                "thumb": "assets/al-futuhat-gallery/10-night-watch-thumb.webp",
+                "alt": {
+                      "ar": "الحراسة الليلية",
+                      "en": "Night Watch"
+                }
+          }
+    ],
     // معلومات حول اللعبة والمطوّر
     info: {
       studio: 'BLACK VEYRA Studio',
@@ -158,6 +254,8 @@ const STORE_ICONS = {
 
 let currentLang = localStorage.getItem('bv-lang') === 'en' ? 'en' : 'ar';
 let activeGameId = null;
+let activeGameView = "overview";
+let gameOverviewScroll = 0;
 
 const pick = (val) => (val && typeof val === 'object' ? val[currentLang] || val.ar || '' : val || '');
 const t = () => I18N[currentLang];
@@ -165,7 +263,50 @@ const t = () => I18N[currentLang];
 const grid = document.getElementById('gamesGrid');
 const profileEl = document.getElementById('gameProfile');
 const lightboxEl = document.getElementById('lightbox');
-const lightboxImg = lightboxEl.querySelector('img');
+const lightboxImg = lightboxEl.querySelector('#lightboxPhoto');
+const lbCount=document.getElementById('lightboxCount'), lbCaption=document.getElementById('lightboxCaption'), lbLoad=document.getElementById('lightboxLoad'), lbThumbs=document.getElementById('lightboxThumbs');
+const lbPrev=lightboxEl.querySelector('.lightbox-prev'),lbNext=lightboxEl.querySelector('.lightbox-next'),lbClose=lightboxEl.querySelector('.lightbox-close');
+let lbShots=[],lbIndex=0,lbVersion=0,lbReturn=null,lbTouch=null;
+function shotItem(shot,i){return typeof shot==='string'?{src:shot,thumb:shot,alt:{ar:'صورة '+(i+1),en:'Image '+(i+1)}}:shot}
+function updateLightboxControls(){
+  const rtl=currentLang==='ar';
+  lbPrev.textContent=rtl?'›':'‹';lbNext.textContent=rtl?'‹':'›';
+  lbPrev.setAttribute('aria-label',t().previousImage);lbNext.setAttribute('aria-label',t().nextImage);
+  lightboxEl.setAttribute('aria-label',t().screenshotsTitle);
+}
+function showShot(index){
+  if(!lbShots.length)return;
+  lbIndex=(index+lbShots.length)%lbShots.length;
+  const item=shotItem(lbShots[lbIndex],lbIndex),caption=item.alt?pick(item.alt):'';
+  const v=++lbVersion;
+  lbCount.textContent=(lbIndex+1)+' / '+lbShots.length;
+  lbCaption.textContent=caption;lbLoad.textContent=t().loadingImage;
+  lightboxImg.alt=caption||'';lightboxImg.src=item.thumb||item.src;
+  lbThumbs.querySelectorAll('button').forEach((b,i)=>{b.classList.toggle('active',i===lbIndex);b.setAttribute('aria-current',i===lbIndex?'true':'false')});
+  const active=lbThumbs.children[lbIndex];if(active){const r=active.getBoundingClientRect(),p=lbThumbs.getBoundingClientRect();if(r.left<p.left||r.right>p.right)active.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'})}
+  const full=new Image();
+  full.onload=()=>{if(v!==lbVersion)return;lightboxImg.src=item.src;lbLoad.textContent='';};
+  full.onerror=()=>{if(v===lbVersion)lbLoad.textContent=t().imageError;};
+  full.src=item.src;
+  // Warm only neighbouring full images; thumbnails stay lightweight.
+  for(const offset of [-1,1]){const adjacent=shotItem(lbShots[(lbIndex+offset+lbShots.length)%lbShots.length],lbIndex);const warm=new Image();warm.src=adjacent.src;}
+}
+function openLightbox(shots,index,trigger){
+  lbShots=shots;lbReturn=trigger;updateLightboxControls();
+  lbThumbs.replaceChildren(...shots.map((shot,i)=>{const item=shotItem(shot,i),b=document.createElement('button'),img=document.createElement('img');b.type='button';b.setAttribute('aria-label',item.alt?pick(item.alt):String(i+1));img.src=item.thumb||item.src;img.alt='';img.loading='lazy';b.append(img);b.addEventListener('click',()=>showShot(i));return b;}));
+  lightboxEl.inert=false;lightboxEl.classList.add('is-open');lightboxEl.setAttribute('aria-hidden','false');showShot(index);lbClose.focus({preventScroll:true});
+}
+function closeLightbox(){
+  if(!lightboxEl.classList.contains('is-open'))return;
+  ++lbVersion;lightboxEl.inert=true;lightboxEl.classList.remove('is-open');lightboxEl.setAttribute('aria-hidden','true');
+  if(lbReturn?.isConnected)lbReturn.focus({preventScroll:true});
+}
+lbPrev.addEventListener('click',()=>showShot(lbIndex-1));lbNext.addEventListener('click',()=>showShot(lbIndex+1));lbClose.addEventListener('click',closeLightbox);
+lightboxEl.addEventListener('click',e=>{if(e.target===lightboxEl)closeLightbox()});
+const stage=document.getElementById('lightboxStage');
+stage.addEventListener('touchstart',e=>{const p=e.changedTouches[0];lbTouch={x:p.clientX,y:p.clientY}}, {passive:true});
+stage.addEventListener('touchend',e=>{if(!lbTouch)return;const p=e.changedTouches[0],dx=p.clientX-lbTouch.x,dy=p.clientY-lbTouch.y;lbTouch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.2)showShot(lbIndex+(currentLang==='ar'?(dx>0?1:-1):(dx<0?1:-1)))},{passive:true});
+
 const langToggle = document.getElementById('langToggle');
 const metaDescEl = document.querySelector('meta[name="description"]');
 
@@ -212,40 +353,33 @@ function infoItem(label, value) {
     </div>`;
 }
 
-function renderStores(stores = []) {
-  if (!stores.length) return '';
+function renderStores(stores = [], hasGameStore = false) {
+  if (!stores.length && !hasGameStore) return '';
   return `
-    <section class="gp-section">
-      <div class="gp-section-title">
-        <h2>${t().downloadTitle}</h2>
-      </div>
+    <section class="gp-section gp-destinations">
+      <div class="gp-section-title"><h2>${t().downloadTitle}</h2></div>
       <div class="gp-stores">
-        ${stores.map((s) => {
-          const icon = STORE_ICONS[s.id] || '';
-          const status = pick(s.status);
-          const tag = s.url ? 'a' : 'div';
-          const attrs = s.url
-            ? `href="${s.url}" target="_blank" rel="noopener"`
-            : `aria-disabled="true"`;
-          return `
-            <${tag} class="gp-store gp-store--${s.id}${s.url ? '' : ' gp-store--disabled'}" ${attrs}>
-              <span class="gp-store-icon">${icon}</span>
-              <span class="gp-store-meta">
-                <span class="gp-store-name">${s.name}</span>
-                <span class="gp-store-status">${status}</span>
-              </span>
-            </${tag}>`;
+        ${stores.map(s => {
+          const icon=STORE_ICONS[s.id] || '', status=pick(s.status);
+          const tag=s.url?'a':'div', attrs=s.url?`href="${s.url}" target="_blank" rel="noopener"`:'aria-disabled="true"';
+          return `<${tag} class="gp-store gp-store--${s.id}${s.url?'':' gp-store--disabled'}" ${attrs}>
+            <span class="gp-store-icon">${icon}</span><span class="gp-store-meta"><span class="gp-store-name">${s.name}</span><span class="gp-store-status">${status}</span></span>
+          </${tag}>`;
         }).join('')}
+        ${hasGameStore ? `<button class="gp-store gp-store--catalog" type="button" id="gpOpenStore"><span class="gp-store-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9h18l-2 12H5L3 9Z"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="gp-store-meta"><span class="gp-store-name">${t().gameStoreShort}</span><span class="gp-store-status">${t().gameStoreAction}</span></span></button>` : ''}
       </div>
     </section>`;
 }
 
 function renderGallery(shots, title) {
   if (shots.length) {
-    return shots.map((src, i) => `
-      <button type="button" class="gp-shot" data-shot="${src}" aria-label="${title} ${i + 1}">
-        <img src="${src}" alt="${title} — ${i + 1}" loading="lazy">
-      </button>`).join('');
+    return shots.map((shot, i) => {
+      const item = typeof shot === "string" ? { src: shot, thumb: shot } : shot;
+      const caption = item.alt ? pick(item.alt) : title + " — " + (i + 1);
+      return `<button type="button" class="gp-shot" data-shot="${item.src}" data-shot-alt="${caption}" aria-label="${caption}">
+        <img src="${item.thumb || item.src}" alt="${caption}" loading="lazy" decoding="async" width="720" height="405">
+      </button>`;
+    }).join("");
   }
   const placeholderSvg = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-4.5-4 3.5-2.5-2L3 18"/></svg>`;
   return Array.from({ length: 3 }, (_, i) => `
@@ -259,7 +393,10 @@ function openGameProfile(id, pushHash = true, preserveScroll = false) {
   const game = GAMES.find((g) => g.id === id);
   if (!game) return;
 
+  const reopenShop = preserveScroll && activeGameId === game.id && activeGameView === "store";
   activeGameId = game.id;
+  activeGameView = "overview";
+  profileEl.classList.remove("shop-open");
   const prevScroll = preserveScroll ? profileEl.scrollTop : 0;
   const info = game.info || {};
   const labels = t().labels;
@@ -268,6 +405,7 @@ function openGameProfile(id, pushHash = true, preserveScroll = false) {
   const desc = pick(game.description);
 
   profileEl.innerHTML = `
+    <div class="gp-overview" id="gpOverview">
     <button type="button" class="gp-back" id="gpBack" aria-label="${t().backToStudio}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
     </button>
@@ -291,14 +429,14 @@ function openGameProfile(id, pushHash = true, preserveScroll = false) {
         <span class="gp-badge">${pick(game.genre)}</span>
       </div>
 
-      ${renderStores(game.stores)}
+      ${renderStores(game.stores, Boolean(game.storeUrl))}
 
       <section class="gp-section">
         <div class="gp-section-title">
           <h2>${t().screenshotsTitle}</h2>
-          <span>${t().screenshotsCount(game.screenshots.length)}</span>
+          <div class="gp-gallery-tools"><span>${t().screenshotsCount(game.screenshots.length)}</span><button type="button" class="gp-gallery-prev" aria-label="${t().previousImage}">${currentLang === "ar" ? "›" : "‹"}</button><button type="button" class="gp-gallery-next" aria-label="${t().nextImage}">${currentLang === "ar" ? "‹" : "›"}</button></div>
         </div>
-        <div class="gp-gallery">
+        <div class="gp-gallery" tabindex="0" aria-label="${t().screenshotsTitle}">
           ${renderGallery(game.screenshots, mainTitle)}
         </div>
       </section>
@@ -327,69 +465,89 @@ function openGameProfile(id, pushHash = true, preserveScroll = false) {
         </div>
       </section>
     </div>
+    </div>
+    ${game.storeUrl ? `<section class="gp-shop" id="gpShop" hidden aria-label="${t().gameStore}">
+      <header class="gp-shop-header">
+        <div class="shop-heading"><button type="button" id="gpShopBack" class="gp-shop-back" aria-label="${t().gameOverview}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+          <img src="${game.icon}" alt=""><div class="shop-title"><strong>${mainTitle}</strong><span>${t().gameStore}</span></div></div>
+        <div class="shop-toolbar">
+          <button type="button" id="gpShopAccount" class="shop-tool" aria-label="${t().storeAccount}" title="${t().storeAccount}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg><span id="gpShopAccountLabel">${t().storeAccount}</span></button>
+          <button type="button" id="gpShopCart" class="shop-tool shop-cart" aria-label="${t().storeCart}" title="${t().storeCart}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 4h2l2 13h12l2-9H7"/><circle cx="9" cy="21" r="1.2"/><circle cx="18" cy="21" r="1.2"/></svg><span class="shop-cart-text">${t().storeCart}</span><b id="gpShopCartCount" aria-live="polite" hidden>0</b></button>
+          <button type="button" id="gpShopLanguage" class="shop-tool shop-lang" aria-label="${t().switchAria}">${t().switchBtn}</button>
+        </div>
+      </header>
+      <iframe id="gpStoreFrame" title="${t().gameStore}" loading="lazy"></iframe>
+    </section>` : ''}
   `;
-
   profileEl.scrollTop = prevScroll;
+  profileEl.inert=false;
   profileEl.classList.add('is-open');
   profileEl.setAttribute('aria-hidden', 'false');
   document.body.classList.add('profile-open');
 
   document.getElementById('gpBack').addEventListener('click', closeGameProfile);
-  profileEl.querySelectorAll('[data-shot]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      lightboxImg.src = btn.dataset.shot;
-      lightboxEl.classList.add('is-open');
-      lightboxEl.setAttribute('aria-hidden', 'false');
-    });
-  });
+  profileEl.querySelector('#gpOpenStore')?.addEventListener('click',()=>openGameShop(true));
+  profileEl.querySelector('#gpShopBack')?.addEventListener('click',()=>closeGameShop(true));
+  const shopSend=action=>document.getElementById('gpStoreFrame')?.contentWindow?.postMessage({type:'bv-store-command',action},'*');
+  profileEl.querySelector('#gpShopAccount')?.addEventListener('click',()=>shopSend('account'));
+  profileEl.querySelector('#gpShopCart')?.addEventListener('click',()=>shopSend('cart'));
+  profileEl.querySelector('#gpShopLanguage')?.addEventListener('click',()=>applyLanguage(currentLang==='ar'?'en':'ar'));
+  profileEl.querySelector('#gpStoreFrame')?.addEventListener('load',()=>shopSend('state'));
+  const gallery=profileEl.querySelector('.gp-gallery');
+  let drag=null,dragged=false;
+  gallery?.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0){drag={x:e.clientX,left:gallery.scrollLeft,id:e.pointerId};dragged=false;}});
+  gallery?.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>9){dragged=true;gallery.classList.add('is-dragging');gallery.setPointerCapture(e.pointerId);gallery.scrollLeft=drag.left-dx;}});
+  const finishDrag=()=>{drag=null;gallery?.classList.remove('is-dragging');setTimeout(()=>dragged=false,100);};
+  gallery?.addEventListener('pointerup',finishDrag);gallery?.addEventListener('pointercancel',finishDrag);gallery?.addEventListener('pointerleave',()=>{if(drag&&!dragged)finishDrag();});
+  gallery?.addEventListener('dragstart',e=>e.preventDefault());
+  gallery?.querySelectorAll('[data-shot]').forEach((btn,i)=>btn.addEventListener('click',()=>{if(!dragged)openLightbox(game.screenshots,i,btn);}));
+  const slideGallery=step=>gallery?.scrollBy({left:step*(currentLang==='ar'?-1:1)*Math.max(160,gallery.clientWidth*.75),behavior:'smooth'});
+  profileEl.querySelector('.gp-gallery-prev')?.addEventListener('click',()=>slideGallery(-1));
+  profileEl.querySelector('.gp-gallery-next')?.addEventListener('click',()=>slideGallery(1));
+  if(reopenShop)openGameShop(false);
 
   if (pushHash && location.hash !== `#game/${game.id}`) {
     history.pushState({ gameId: game.id }, '', `#game/${game.id}`);
   }
 }
 
+function openGameShop(push=true){
+  const game=GAMES.find(g=>g.id===activeGameId),shop=document.getElementById('gpShop'),overview=document.getElementById('gpOverview'),frame=document.getElementById('gpStoreFrame');
+  if(!game||!shop||!frame)return;
+  if(activeGameView!=='store')gameOverviewScroll=profileEl.scrollTop;
+  activeGameView='store';overview.hidden=true;shop.hidden=false;profileEl.classList.add('shop-open');profileEl.scrollTop=0;
+  const src=game.storeUrl+'?embed=1&lang='+currentLang+'#'+game.id;
+  if(frame.getAttribute('src')!==src)frame.src=src;
+  if(push&&location.hash!=='#game/'+game.id+'/store')history.pushState({gameId:game.id,view:'store'},'','#game/'+game.id+'/store');
+}
+function closeGameShop(update=true){
+  const shop=document.getElementById('gpShop'),overview=document.getElementById('gpOverview');
+  if(activeGameView!=='store'||!shop||!overview)return;
+  activeGameView='overview';shop.hidden=true;overview.hidden=false;profileEl.classList.remove('shop-open');profileEl.scrollTop=gameOverviewScroll;
+  if(update&&activeGameId)history.replaceState({gameId:activeGameId},'','#game/'+activeGameId);
+  document.getElementById('gpOpenStore')?.focus({preventScroll:true});
+}
 function closeGameProfile() {
   if (!profileEl.classList.contains('is-open')) return;
-  activeGameId = null;
-  profileEl.classList.remove('is-open');
-  profileEl.setAttribute('aria-hidden', 'true');
-  document.body.classList.remove('profile-open');
-  if (location.hash.startsWith('#game/')) {
-    history.pushState(null, '', '#games');
-  }
+  closeLightbox();activeGameId = null;activeGameView='overview';profileEl.classList.remove('is-open','shop-open');profileEl.inert=true;profileEl.setAttribute('aria-hidden','true');document.body.classList.remove('profile-open');
+  if(location.hash.startsWith('#game/'))history.pushState(null,'','#games');
 }
-
-grid.addEventListener('click', (e) => {
-  const card = e.target.closest('[data-game-id]');
-  if (card) openGameProfile(card.dataset.gameId);
-});
-
-lightboxEl.addEventListener('click', () => {
-  lightboxEl.classList.remove('is-open');
-  lightboxEl.setAttribute('aria-hidden', 'true');
-});
-
-window.addEventListener('popstate', () => {
-  if (location.hash.startsWith('#game/')) {
-    openGameProfile(location.hash.slice(6), false);
-  } else {
-    activeGameId = null;
-    profileEl.classList.remove('is-open');
-    profileEl.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('profile-open');
+grid.addEventListener('click',e=>{const card=e.target.closest('[data-game-id]');if(card)openGameProfile(card.dataset.gameId);});
+function syncGameRoute(){
+  const parts=location.hash.split('/');
+  if(parts[0]==='#game'&&parts[1]){openGameProfile(parts[1],false);if(parts[2]==='store')openGameShop(false);}
+  else{closeLightbox();activeGameId=null;activeGameView='overview';profileEl.classList.remove('is-open','shop-open');profileEl.inert=true;profileEl.setAttribute('aria-hidden','true');document.body.classList.remove('profile-open');}
+}
+window.addEventListener('popstate',syncGameRoute);
+window.addEventListener('keydown',e=>{
+  if(lightboxEl.classList.contains('is-open')){
+    if(e.key==='Escape'){e.preventDefault();closeLightbox();}
+    else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();const next=e.key===(currentLang==='ar'?'ArrowLeft':'ArrowRight');showShot(lbIndex+(next?1:-1));}
+  }else if(e.key==='Escape'&&profileEl.classList.contains('is-open')){
+    if(activeGameView==='store')closeGameShop(true);else closeGameProfile();
   }
 });
-
-window.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    if (lightboxEl.classList.contains('is-open')) {
-      lightboxEl.classList.remove('is-open');
-      lightboxEl.setAttribute('aria-hidden', 'true');
-    } else if (profileEl.classList.contains('is-open')) {
-      closeGameProfile();
-    }
-  }
-});
+window.addEventListener('message',e=>{const frame=document.getElementById('gpStoreFrame');if(!frame||e.source!==frame.contentWindow)return;if(e.data?.type==='bv-store-back')closeGameShop(true);if(e.data?.type==='bv-store-state'){const count=document.getElementById('gpShopCartCount'),label=document.getElementById('gpShopAccountLabel');if(count){const n=Math.max(0,Number(e.data.count)||0);count.textContent=n>99?'99+':String(n);count.hidden=n===0;}if(label)label.textContent=e.data.signedIn?t().storeSignedIn:t().storeAccount;}});
 
 /* ---------- ظهور العناصر عند التمرير ---------- */
 const observer = new IntersectionObserver((entries) => {
@@ -456,6 +614,7 @@ function applyLanguage(lang, rerenderCards = true) {
   });
 
   updateGateHint();
+  updateLightboxControls();
 
   if (rerenderCards) {
     const isUnlocked = !document.body.classList.contains('locked');
@@ -517,60 +676,100 @@ const gate = document.getElementById('gate');
 const bgm = document.getElementById('bgm');
 const toggle = document.getElementById('musicToggle');
 const MUSIC_VOLUME = 0.6;
-
-// رفع الصوت تدريجيًا بدل ما يبدأ فجأة
-function fadeTo(target, ms = 1500) {
-  const start = bgm.volume;
-  const t0 = performance.now();
-  return new Promise((resolve) => {
-    (function step(now) {
+let entered = false, musicWanted = true, playbackAttempt = 0, fadeVersion = 0;
+function setMusicState(on) {
+  toggle.classList.toggle('is-muted', !on);
+  toggle.setAttribute('aria-pressed', String(on));
+}
+function fadeTo(target, ms = 900) {
+  const version = ++fadeVersion;
+  const start = bgm.volume, t0 = performance.now();
+  return new Promise(resolve => {
+    function step(now) {
+      if (version !== fadeVersion) { resolve(false); return; }
       const k = Math.min((now - t0) / ms, 1);
-      bgm.volume = start + (target - start) * k;
-      k < 1 ? requestAnimationFrame(step) : resolve();
-    })(t0);
+      bgm.volume = Math.max(0, Math.min(1, start + (target - start) * k));
+      if (k < 1) requestAnimationFrame(step);
+      else resolve(true);
+    }
+    requestAnimationFrame(step);
   });
 }
-
-function enterSite() {
-  if (gate.classList.contains('is-opening')) return;
-
-  // التشغيل لازم يصير داخل حدث الضغط حتى المتصفح يسمح بالصوت
-  bgm.volume = 0;
-  bgm.play().then(() => fadeTo(MUSIC_VOLUME)).catch(() => toggle.classList.add('is-muted'));
-  if (navigator.vibrate) navigator.vibrate(30);
-
-  gate.classList.add('is-opening');
-  setTimeout(() => {
-    gate.classList.add('is-gone');
-    document.body.classList.remove('locked');
-    toggle.classList.add('is-shown');
-    startReveal();
-  }, 550);
-  setTimeout(() => gate.remove(), 1500);
+async function startMusic(fade = true) {
+  const attempt = ++playbackAttempt;
+  ++fadeVersion;
+  if (fade) bgm.volume = 0;
+  else bgm.volume = MUSIC_VOLUME;
+  try {
+    await bgm.play();
+    if (attempt !== playbackAttempt) return;
+    if (!musicWanted || document.hidden) { bgm.pause(); return; }
+    setMusicState(true);
+    if (fade) fadeTo(MUSIC_VOLUME, 900);
+  } catch (err) {
+    if (attempt === playbackAttempt) { musicWanted = false; setMusicState(false); }
+  }
 }
-
+function buildGateCut(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!CSS.supports('clip-path','polygon(0 0,100% 0,100% 100%)'))return false;
+  const emblem=gate.querySelector('.gate-seal img'),seal=gate.querySelector('.gate-seal');
+  if(!emblem||!seal)return false;
+  const r=emblem.getBoundingClientRect(),box=gate.getBoundingClientRect(),w=box.width,h=box.height;
+  if(!w||!h||!r.width)return false;
+  // The crest's actual diagonal runs at -32 degrees and intersects its image near 50% x / 45% y.
+  const angle=-32*Math.PI/180,m=Math.tan(angle),x=r.left-box.left+r.width*.5,y=r.top-box.top+r.height*.45;
+  const leftY=y-m*x,rightY=y+m*(w-x),distance=Math.hypot(w,h)*.86,L=Math.hypot(w,h)*2.2;
+  const sealTransform=getComputedStyle(seal).transform;
+  const glow=gate.querySelector('.gate-glow');const glowTransform=glow?getComputedStyle(glow).transform:'none';const glowOpacity=glow?getComputedStyle(glow).opacity:'.35';
+  const pieces=[];
+  for(const top of [true,false]){
+    const piece=gate.cloneNode(true);piece.removeAttribute('id');piece.removeAttribute('role');piece.removeAttribute('tabindex');piece.removeAttribute('data-i18n-aria');piece.setAttribute('aria-hidden','true');piece.inert=true;
+    piece.className='gate gate-cut-piece';
+    piece.style.clipPath=top?('polygon(0px -2000px,'+w+'px -2000px,'+w+'px '+rightY+'px,0px '+leftY+'px)'):('polygon(0px '+leftY+'px,'+w+'px '+rightY+'px,'+w+'px '+(h+2000)+'px,0px '+(h+2000)+'px)');
+    const dir=top?-1:1;
+    piece.style.setProperty('--cut-x',(dir*Math.abs(Math.sin(angle))*distance)+'px');piece.style.setProperty('--cut-y',(dir*Math.cos(angle)*distance)+'px');
+    piece.style.setProperty('--seam-x',x+'px');piece.style.setProperty('--seam-y',y+'px');piece.style.setProperty('--seam-length',L+'px');
+    piece.querySelector('.gate-seal').style.transform=sealTransform;
+    const pg=piece.querySelector('.gate-glow');if(pg){pg.style.transform=glowTransform;pg.style.opacity=glowOpacity;}
+    const edge=piece.querySelector('.gate-slash');edge.className='gate-cut-edge';
+    pieces.push(piece);
+  }
+  gate.append(...pieces);gate.classList.add('is-cut');return true;
+}
+function enterSite() {
+  if (entered) return;
+  entered = true; musicWanted = true; startMusic(true);
+  if (navigator.vibrate) navigator.vibrate(18);
+  const cinematic=buildGateCut();
+  gate.classList.add('is-opening');
+  document.body.classList.add('gate-revealing');
+  const reveal=()=>{document.body.classList.remove('locked');toggle.classList.add('is-shown');startReveal();if(location.hash.startsWith('#game/'))syncGameRoute();};
+  if(cinematic){
+    setTimeout(reveal,190);
+    setTimeout(()=>{gate.remove();document.body.classList.remove('gate-revealing');},1000);
+  }else{
+    gate.classList.add('is-gone');reveal();
+    setTimeout(()=>{gate.remove();document.body.classList.remove('gate-revealing');},260);
+  }
+}
 gate.addEventListener('click', enterSite);
-gate.addEventListener('keydown', (e) => {
+gate.addEventListener('keydown', e => {
   if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enterSite(); }
 });
-
 toggle.addEventListener('click', async () => {
-  if (bgm.paused) {
-    bgm.volume = 0;
-    await bgm.play().catch(() => {});
-    toggle.classList.remove('is-muted');
-    fadeTo(MUSIC_VOLUME, 800);
-  } else {
-    toggle.classList.add('is-muted');
-    await fadeTo(0, 400);
-    bgm.pause();
+  musicWanted = !musicWanted;
+  if (musicWanted) await startMusic(true);
+  else {
+    const attempt = ++playbackAttempt;
+    setMusicState(false);
+    if (await fadeTo(0, 300) && attempt === playbackAttempt && !musicWanted) bgm.pause();
   }
 });
-
-// إيقاف الموسيقى لما المستخدم يطلع من التبويب، ورجوعها لما يرجع
+bgm.addEventListener('error', () => { musicWanted = false; setMusicState(false); });
 document.addEventListener('visibilitychange', () => {
-  if (toggle.classList.contains('is-muted') || !toggle.classList.contains('is-shown')) return;
-  document.hidden ? bgm.pause() : bgm.play().catch(() => {});
+  if (!entered) return;
+  if (document.hidden) { ++playbackAttempt; ++fadeVersion; bgm.pause(); }
+  else if (musicWanted) startMusic(false);
 });
 
 /* ---------- منع حفظ وسحب الصور والأيقونات (عدا صور من داخل اللعبة) ---------- */
@@ -589,3 +788,7 @@ document.addEventListener('dragstart', (e) => {
     e.preventDefault();
   }
 });
+
+// Social accounts remain future-ready, but visitors stay on the studio page.
+let socialToastTimer;const socialToast=document.getElementById("socialToast");
+document.querySelectorAll("[data-social-soon]").forEach(button=>button.addEventListener("click",()=>{socialToast.textContent=t().soon;socialToast.classList.add("show");clearTimeout(socialToastTimer);socialToastTimer=setTimeout(()=>socialToast.classList.remove("show"),2000)}));
